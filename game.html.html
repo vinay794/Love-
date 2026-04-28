@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head><title>Game</title></head>
+<body style="text-align:center; background:#222; color:white; padding-top:100px;">
+
+<h2>Ek question 😏</h2>
+
+<p>Do you like me?</p>
+
+<button onclick="yes()">Yes ❤️</button>
+<button onmouseover="move(this)">No 😜</button>
+
+<script>
+function yes(){
+  window.location.href="final.html";
+}
+
+function move(btn){
+  btn.style.position="absolute";
+  btn.style.top=Math.random()*300+"px";
+  btn.style.left=Math.random()*300+"px";
+}
+</script>
+
+</body>
+</html>
